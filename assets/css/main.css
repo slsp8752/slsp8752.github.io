@@ -18,11 +18,19 @@
 		vertical-align: baseline;
 	}
 
+	.centerframe{
+ 		width: 960px;
+		height: 540px; 
+		margin: 0 auto; 
+		display: block;
+	}
+
 	article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section {
 		display: block;
 	}
 
 	body {
+		/* background-color: #000000; */
 		line-height: 1;
 	}
 
@@ -1623,7 +1631,7 @@
 	}
 
 	body {
-		background: #ffffff;
+		background: #FFFFFF;
 	}
 
 		body.is-loading *, body.is-loading *:before, body.is-loading *:after {
@@ -1640,7 +1648,8 @@
 /* Type */
 
 	body, input, select, textarea {
-		color: #585858;
+		/* color: #585858; */
+		color:#3e3e3e;
 		font-family: "Source Sans Pro", Helvetica, sans-serif;
 		font-size: 16pt;
 		font-weight: 300;
@@ -1669,13 +1678,13 @@
 		-ms-transition: border-bottom-color 0.2s ease, color 0.2s ease;
 		transition: border-bottom-color 0.2s ease, color 0.2s ease;
 		text-decoration: none;
-		color: #585858;
+		color: #ec6888;
 		border-bottom: dotted 1px rgba(88, 88, 88, 0.5);
 	}
 
 		a:hover {
 			border-bottom-color: transparent;
-			color: #f2849e !important;
+			color: #ffb5c7 !important;
 		}
 
 	strong, b {
@@ -2695,7 +2704,7 @@
 				padding: 1em;
 				border-radius: 4px;
 				border-bottom: 0;
-				color: #ffffff;
+				color: #ececec;
 				text-align: center;
 				text-decoration: none;
 				z-index: 3;
@@ -2706,7 +2715,7 @@
 				}
 
 				.tiles article > a:hover {
-					color: #ffffff !important;
+					color: #FFFFFF !important;
 				}
 
 				.tiles article > a h2 {
@@ -2730,28 +2739,28 @@
 					}
 
 			.tiles article.style1 > .image:before {
-				background-color: #556270;
-			}
+							background-color: #556270;
+						}
 
-			.tiles article.style2 > .image:before {
-				background-color: #4ecdc4;
-			}
+						.tiles article.style2 > .image:before {
+							background-color: #4ecdc4;
+						}
 
-			.tiles article.style3 > .image:before {
-				background-color: #c7f464;
-			}
+						.tiles article.style3 > .image:before {
+							background-color: #c7f464;
+						}
 
-			.tiles article.style4 > .image:before {
-				background-color: #ff6b6b;
-			}
+						.tiles article.style4 > .image:before {
+							background-color: #ff6b6b;
+						}
 
-			.tiles article.style5 > .image:before {
-				background-color: #c44d58;
-			}
+						.tiles article.style5 > .image:before {
+							background-color: #c44d58;
+						}
 
-			.tiles article.style6 > .image:before {
-				background-color: #7f637f;
-			}
+						.tiles article.style6 > .image:before {
+							background-color: #7f637f;
+						}
 
 			body:not(.is-touch) .tiles article:hover > .image {
 				-moz-transform: scale(1.1);
@@ -3202,7 +3211,7 @@
 
 	#footer {
 		padding: 5em 0 6em 0 ;
-		background-color: #f6f6f6;
+		background-color: #f0f0f0;
 	}
 
 		#footer > .inner {
@@ -3240,7 +3249,7 @@
 				margin-top: 5em;
 				list-style: none;
 				font-size: 0.8em;
-				color: rgba(88, 88, 88, 0.5);
+				color: #787878;
 			}
 
 				#footer > .inner .copyright a {
