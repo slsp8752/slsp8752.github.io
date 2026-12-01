@@ -51,6 +51,10 @@
         "title": "LCP 'Fear the Reaper' Trophy",
         "media": [
             {
+                "file": "LCPreaper2.png",
+                "caption": "The finished trophy with the 2026 winners, may they rest in peace."
+            },
+            {
                 "file": "LCPreaper.png",
                 "caption": "The finished trophy with the 2026 placeholder tombstones."
             },
@@ -58,6 +62,7 @@
                 "file": "LCPreaper1.png",
                 "caption": "The trophy before the tombstones and tournament title were added. The 'LCP' letters get a little lost behind the tombstones, so I guess they're more of a secret now!"
             }
+
         ],
         "description": [
             "This is one of several trophies I designed for [Lyons Classic Pinball](https://www.lyonsclassicpinball.com/). This trophy was made for the Halloween 'Fear the Reaper' tournament, where all of the games played are somewhat related to Halloween.",
@@ -160,10 +165,17 @@
         "media": [
             {
                 "file": "bunchafreaks.png",
-                "caption": ""
+                "caption": "The bunchafreaks sticker in all its freakyness."
+            },
+            {
+                "file": "bunchafreaks1.png",
+                "caption": "The original doodle page."
             }
         ],
-        "description": [],
+        "description": [
+            "Me and my friend [Gus](https://gusbus.space/) took turns drawing line segments to make a collaborative doodle scene. I then took the result and traced/colored it, then made some stickers.",
+            "[View it bigger](/assets/images/projects/full_res/bunchafreaks_full.png)"
+        ],
         "date": "6/16/2026",
         "pride": "6",
         "tags": [
@@ -175,6 +187,14 @@
         "media": [
             {
                 "file": "cards2.png",
+                "caption": ""
+            },
+            {
+                "file": "cards1.png",
+                "caption": ""
+            },
+            {
+                "file": "cards.png",
                 "caption": ""
             }
         ],
@@ -276,7 +296,11 @@
                 "caption": "The full doodle page before it was chopped into pieces (digitally)."
             }
         ],
-        "description": ["I took a page of doodles made at [Creatives Club Boulder](https://creativesclub.art/), separated them out, and turned them into a zine!","You can view the full zine [here](https://zinesforever.com/z/doodle-nights-vol-1)."],
+        "description": [
+            "I took a page of doodles I drew at [Creatives Club Boulder](https://creativesclub.art/), separated them out, and turned them into a zine!",
+            "You can view the full zine [here](https://zinesforever.com/z/doodle-nights-vol-1).",
+            "More zines: [Rough Craft](/projects/?project=rough-craft-zine), [Rest](/projects/?project=rest-zine), [Hallowzine](/projects/?project=hallowzine)"
+        ],
         "date": "9/11/2026",
         "pride": "7",
         "tags": [
@@ -404,7 +428,8 @@
         ],
         "description": [
             "I hosted two collage nights at my house for Halloween and turned the results into a zine!",
-            "My collages are shown in the gallery above. You can view the full zine [here.](https://zinesforever.com/z/hallowzine-2026)"
+            "My collages are shown in the gallery above. You can view the full zine [here.](https://zinesforever.com/z/hallowzine-2026)",
+            "More zines: [Rough Craft](/projects/?project=rough-craft-zine), [Rest](/projects/?project=rest-zine), [Doodle Nights](/projects/?project=doodle-nights-zine)"
         ],
         "date": "10/31/2026",
         "pride": "8",
@@ -751,6 +776,18 @@
         "media": [
             {
                 "file": "startracer.png",
+                "caption": ""
+            },
+            {
+                "file": "startracer1.png",
+                "caption": ""
+            },
+            {
+                "file": "startracer2.png",
+                "caption": ""
+            },
+            {
+                "file": "startracer3.png",
                 "caption": ""
             }
         ],
