@@ -12,6 +12,8 @@ function capitalize(str){
 function slugify(title) {
     if(title === " ̶D̶R̶O̶W̶N̶") {
         return "drown";
+    } else if(title === "OVER&OVER&OVER") {
+        return "over-over-over"
     }
     return title.toLowerCase().replaceAll(" ", "-").replaceAll("'", "");
 }
@@ -25,6 +27,8 @@ function deslug(slug) {
         return "LCP 'Fear the Reaper' Trophy";
     } else if(slug === 'lcp-out-of-time-trophy') {
         return "LCP 'Out of Time' Trophy";
+    } else if(slug === "over-over-over") {
+        return "OVER&OVER&OVER";
     }
     const spaced = slug.replaceAll("-", " ");
     return capitalize(spaced);

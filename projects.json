@@ -187,18 +187,21 @@
         "media": [
             {
                 "file": "cards2.png",
-                "caption": ""
+                "caption": "The cards, printed on cardstock and laminated."
             },
             {
                 "file": "cards1.png",
-                "caption": ""
+                "caption": "The first nine cards."
             },
             {
                 "file": "cards.png",
-                "caption": ""
+                "caption": "The second nine cards."
             }
         ],
-        "description": [],
+        "description": [
+            "I was inspired to start a 'junk journal' from [this video by Alfred Valley](https://www.youtube.com/watch?v=OAB6HNi7K1c) and [this video by Miscast](https://www.youtube.com/watch?v=Fr-McdJX7Gw). I then watched [this video about making a deck of inspiration cards](https://www.youtube.com/watch?v=CUxIRnHvkxs) and decided to turn some of the pages of my journal into cards.",
+            "[Click here to download the cards in full resolution](https://drive.google.com/drive/folders/1wefaq7nRiJHbKgOQt54hZuXzDZhHyQKP?usp=drive_link). Let me know if you do anything fun with them!"
+        ],
         "date": "7/06/2026",
         "pride": "9",
         "tags": [
@@ -807,10 +810,15 @@
         "media": [
             {
                 "file": "thegallery.png",
-                "caption": ""
+                "caption": "You, The Duck, exploring The Gallery."
             }
         ],
-        "description": [],
+        "description": [
+            "[ENTER THE GALLERY](/the-gallery/)",
+            "I got the idea of making an art gallery as a 'video game' from Official Electric's [Nothing Gallery](https://officialelectric.itch.io/nothing-gallery). That idea stayed in the back of my head until I came across the silly little game engine [wareware](https://wareware.rip/), and the small website maker [wobble](https://wwwobble.org/).",
+            "I decided to smash wareware and wobble (so many W's!) together to make a little gallery going into the process behind some of my digital collage work.",
+            "Pieces on display in the gallery: [Swimming Upstream](/projects/?project=swimming-upstream), [Sixth Cents](/projects/?project=sixth-cents), [Dino Star](/projects/?project=dino-star), and [OVER&OVER&OVER](/projects/?project=over-over-over)."
+        ],
         "date": "5/03/2026",
         "pride": "7",
         "tags": [
