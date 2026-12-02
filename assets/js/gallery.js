@@ -126,6 +126,7 @@ fetch('../../projects.json')
             const title = document.getElementById("project-name");
             if(loadedProject == null) {
                 // handle non-valid project
+                document.title = `??? - Slaton Spangler`;
                 title.innerHTML = "The project you're looking for doesn't exist!";
                 title.style.textAlign = "center";
                 document.getElementById("slide-controls").style.display = "none";
@@ -139,7 +140,7 @@ fetch('../../projects.json')
 
             } else {
                 title.innerHTML = loadedProject.title;
-                document.title = loadedProject.title;
+                document.title = `${loadedProject.title} - Slaton Spangler`;
                 const date = document.getElementById("project-date");
                 date.innerHTML = loadedProject.date;
                 const descriptionContainer = document.getElementById("project-description");

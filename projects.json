@@ -80,10 +80,22 @@
         "media": [
             {
                 "file": "agitator.png",
-                "caption": ""
+                "caption": "'Agitator'"
+            },
+            {
+                "file": "escapement.png",
+                "caption": "'Escapement'"
+            },
+            {
+                "file": "pilot.png",
+                "caption": "'Pilot'"
             }
         ],
-        "description": [],
+        "description": [
+            "This is a series of bird posters I made. It was my first time trying out photo-bashing scans of old books, which I've done a lot more of since. Each one is titled after one of the labels on the page, which reframe descriptions from a book about household machinery.",
+            "I intended for the word 'escapement' to be taken in a 'free from your worries' kind of way. But then I accidentally pointed the arrow at the bird's butt.",
+            "['Agitator' Full Res](/assets/images/projects/full_res/agitator_full.png), ['Escapement' Full Res](/assets/images/projects/full_res/escapement_full.png), ['Pilot' Full Res](/assets/images/projects/full_res/pilot_full.png)"
+        ],
         "date": "3/04/2018",
         "pride": "5",
         "tags": [
@@ -112,10 +124,29 @@
         "media": [
             {
                 "file": "bentcamera.png",
-                "caption": ""
+                "caption": "A self portrait, very recognizable."
+            },
+            {
+                "file": "bentcamera3.png",
+                "caption": "I love the amount of noisy texture the camera adds to big blocky shapes like this road sign."
+            },
+            {
+                "file": "bentcamera4.png",
+                "caption": "I tweaked the colors and added a pixel sorted background for this, but the picture of the dinosaur comes from the camera originally."
+            },
+            {
+                "file": "bentcamera1.png",
+                "caption": "The camera from the outside. It has an aftermarket cell phone camera lens glued in place. It is not exactly centered."
+            },
+            {
+                "file": "bentcamera2.png",
+                "caption": "I originally intended to wire up controls to these pins, but my bad solder blob made cool enough effects that I just left it."
             }
         ],
-        "description": [],
+        "description": [
+            "I circuit bent a toy camera by bridging the connections to the camera sensor. Then I made some art with it.",
+            "Textures from the camera are a part of [FLOCK](/projects/?project=flock), [ ̶D̶R̶O̶W̶N̶](/projects/?project=drown), and [OVER&OVER&OVER](/projects/?project=over-over-over)"
+        ],
         "date": "3/23/2025",
         "pride": "6",
         "tags": [
@@ -135,7 +166,11 @@
                 "caption": "A demo of the background being revealed through goofy human motion."
             }
         ],
-        "description": [],
+        "description": [
+            "Me and [Teddy Lowe](https://teddylowe.wordpress.com/) created interactive signage for the Boulder Public Library maker space 'BLDG61'.",
+            "The sign used a Kinect to track your body, and your movements reveal the background of the logo being projected onto the wall. The background consisted of a slideshow of BLDG61 member projects mixed in with abstract animations.",
+            "We used TouchDesigner to create the visuals, and strapped a laptop to the ceiling to run the whole thing."
+        ],
         "date": "10/29/2017",
         "pride": "7",
         "tags": [
@@ -148,10 +183,13 @@
         "media": [
             {
                 "file": "btuarcade.png",
-                "caption": ""
+                "caption": "The arcade playing Bust-A-Move (Puzzle Bobble)."
             }
         ],
-        "description": [],
+        "description": [
+            "I found someone's abandoned arcade cabinet on Craigslist and wheeled it over to the BTU Lab, the maker space I was essentially living at. Beyond setting up the software and wiring the controls, I made the arcade control box and mounted lights that turned the color of the average color of the screen and laser cut a marquee for the cabinet.",
+            "And I put a real big heavy CRT TV in there too, is was a nightmare to move."
+        ],
         "date": "3/13/2016",
         "pride": "7",
         "tags": [
@@ -684,10 +722,18 @@
         "media": [
             {
                 "file": "roughcraft.png",
-                "caption": ""
+                "caption": "The rough craft cover, featuring my office name plate and axolotl sketches that turned into a tattoo on my arm."
+            },
+            {
+                "file": "roughcraft1.png",
+                "caption": "One of the original collages for the zine. The text says 'a sense of desire'."
             }
         ],
-        "description": [],
+        "description": [
+            "I turned some of my artwork into a zine to give out at Boulder Zine Fest. I also made a couple original pieces to fill out the pages.",
+            "View the full zine [here](https://zinesforever.com/z/rough-craft-zinesforever-edition).",
+            "More zines: [Doodle Nights](/projects/?project=doodle-nights-zine), [Rest](/projects/?project=rest-zine), [Hallowzine](/projects/?project=hallowzine)"
+        ],
         "date": "4/04/2026",
         "pride": "7",
         "tags": [
@@ -731,10 +777,22 @@
         "media": [
             {
                 "file": "sketchbooklindsey.png",
-                "caption": ""
+                "caption": "Birds made from paint smears."
+            },
+            {
+                "file": "sketchbooklindsey1.png",
+                "caption": "Layers of birds."
+            },
+            {
+                "file": "sketchbooklindsey2.png",
+                "caption": "Painting and drawing over a postcard."
+            },
+            {
+                "file": "sketchbooklindsey3.png",
+                "caption": "A lot of the time I just start drawing lines and see where it goes."
             }
         ],
-        "description": [],
+        "description": ["I started a collaborative sketchbook with my friend Lindsey over a decade ago. We add things to the pages and trade it back and forth when we remember it exists."],
         "date": "10/26/2016",
         "pride": "8",
         "tags": [
@@ -779,22 +837,28 @@
         "media": [
             {
                 "file": "startracer.png",
-                "caption": ""
+                "caption": "Star Tracer! It's much less photogenic in person, its vibes are best experienced with the human eye."
             },
             {
                 "file": "startracer1.png",
-                "caption": ""
+                "caption": "The three potential printouts from solving the puzzle."
             },
             {
                 "file": "startracer2.png",
-                "caption": ""
+                "caption": "A shot of the left wall while it was being debugged. There were so many wiring issues."
             },
             {
                 "file": "startracer3.png",
-                "caption": ""
+                "caption": "The adjacency matrices for the button shapes that define the constellations. Don't look too close if you don't want spoilers for the solution!"
             }
         ],
-        "description": [],
+        "description": [
+            "Star Tracer is an interactive puzzle room I created for [Meow Wolf](https://meowwolf.com/)'s [House of Eternal Return](https://meowwolf.com/visit/santa-fe) while I was working there. The goal is to trace out the constellations on the eleven shapes made of buttons and lights. Solving the puzzle rewards you with a light show and a thermal paper printout.",
+            "At some point I came up with the 'lore' that Star Tracer is a spaceship being piloted by birds, and that the button shapes and constellation tracing was how they piloted the ship. I stand by that decision, because it's dumb.",
+            "I'm very proud of Star Tracer, especially because I was way in over my head. I missed my initial deadline by a lot. It was a lot of hard work, but it turned out amazing. Give it a go if you're ever in Santa Fe!",
+            "Big thanks to [Blas Ramirez](https://credits.meowwolf.com/people/blas-ramirez/) and [Shiloh Heyman](https://credits.meowwolf.com/people/shiloh-heyman/) for their fabrication help. The constellation window and prize dispenser wouldn't have happened without them.",
+            "Cover image beautifully shot by [Kate Russell](https://katerussellphotography.com/meowwolf/)."
+        ],
         "date": "4/01/2019",
         "pride": "10",
         "tags": [
@@ -811,12 +875,17 @@
             {
                 "file": "thegallery.png",
                 "caption": "You, The Duck, exploring The Gallery."
+            },
+            {
+                "file": "thegallery1.png",
+                "caption": "I made all of the gallery slides with wobble, then used wareware's 'CSS crimes' feature to hide/show them when you get near a piece in the gallery."
             }
         ],
         "description": [
             "[ENTER THE GALLERY](/the-gallery/)",
             "I got the idea of making an art gallery as a 'video game' from Official Electric's [Nothing Gallery](https://officialelectric.itch.io/nothing-gallery). That idea stayed in the back of my head until I came across the silly little game engine [wareware](https://wareware.rip/), and the small website maker [wobble](https://wwwobble.org/).",
             "I decided to smash wareware and wobble (so many W's!) together to make a little gallery going into the process behind some of my digital collage work.",
+            "I submitted The Gallery to [Torn leaf](https://tornleaf.gallery/), an upcoming experimental online gallery. I thought it would be funny to submit an art gallery to an art gallery.",
             "Pieces on display in the gallery: [Swimming Upstream](/projects/?project=swimming-upstream), [Sixth Cents](/projects/?project=sixth-cents), [Dino Star](/projects/?project=dino-star), and [OVER&OVER&OVER](/projects/?project=over-over-over)."
         ],
         "date": "5/03/2026",
