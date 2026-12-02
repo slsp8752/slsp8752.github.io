@@ -54,7 +54,12 @@ a {
     color: var(--background-highlight-color);
 }
 
+.button-88x31:hover {
+    transform: translateY(-1px);
+}
+
 .flex-center {
+    gap: .3rem;
     display: flex;
     justify-content: center;
     align-items: center;
