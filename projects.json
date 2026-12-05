@@ -312,11 +312,19 @@
         "title": "Lava Lamp Cow",
         "media": [
             {
-                "file": "cow.png",
-                "caption": ""
+                "file": "cow2.gif",
+                "caption": "Mooooo!"
+            },
+            {
+                "embed": "https://www.youtube.com/embed/1wdq5LLaMbE",
+                "caption": "1080P HD Mooooo!"
             }
+            
         ],
-        "description": [],
+        "description": [
+            "A looping cow animation I made while playing around with TouchDesigner.",
+            "Backgrounds by [Benjamin Suter](https://www.instagram.com/benjaminjsuter/)"
+        ],
         "date": "5/14/2021",
         "pride": "5",
         "tags": [
@@ -347,10 +355,13 @@
         "media": [
             {
                 "file": "dinostar.png",
-                "caption": ""
+                "caption": "Off kilter, star-shaped, and ready to party."
             }
         ],
-        "description": [],
+        "description": [
+            "A digital collage made from old drawings of mine.",
+            "This piece is featured in [The Gallery](/projects/?project=the-gallery)."
+        ],
         "date": "12/20/2025",
         "pride": "7",
         "tags": [
@@ -386,10 +397,10 @@
         "media": [
             {
                 "file": "eyecu.png",
-                "caption": ""
+                "caption": "The device! A bunch of sensors lumped together in a fashionable Sparkfun Red."
             }
         ],
-        "description": [],
+        "description": ["EyeCU was a project to try to log data about air quality and foot traffic around CU Boulder."],
         "date": "4/01/2018",
         "pride": "5",
         "tags": [
@@ -403,10 +414,13 @@
         "media": [
             {
                 "file": "facewall.png",
-                "caption": ""
+                "caption": "The wall of faces."
             }
         ],
-        "description": [],
+        "description": [
+            "'Facewall' displayed the current members of the BTU Lab maker space. The name labels were originally printed out using a label maker. FaceWall Studio was a small web app that added text to pictures in the same style as a label maker so there was less time spent making labels and more time spent making stuff!",
+            "[You can try it out yourself](/facewall-studio) if you really want to."
+        ],
         "date": "2/03/2017",
         "pride": "4",
         "tags": [
@@ -419,7 +433,7 @@
         "media": [
             {
                 "file": "fastled.png",
-                "caption": ""
+                "caption": "Make your LEDs the color of these boats!"
             }
         ],
         "description": [
@@ -437,10 +451,10 @@
         "media": [
             {
                 "file": "foodforthought.png",
-                "caption": ""
+                "caption": "A preview of the app's different screens."
             }
         ],
-        "description": [],
+        "description": ["For my senior project at CU, I prototyped a cross-platform mobile app that helped organize [Food For Thought](https://foodforthoughtdenver.org/) volunteers."],
         "date": "5/01/2017",
         "pride": "2",
         "tags": [
@@ -476,10 +490,13 @@
         "media": [
             {
                 "file": "gobstopper.png",
-                "caption": ""
+                "caption": "Tasty or gross? Or both?"
             }
         ],
-        "description": [],
+        "description": [
+            "Playing around with slicing up textures and reconnecting them in specific shapes.",
+            "DISCLAIMER: The textures in this image were created with a now defunct version of ArtBreeder, which is a precursor to modern generative AI. I no longer use generative AI in my work, and this early tool was not capable of generating cohesive scenes, but I still believe it is important to denote that a form of generative AI was used."
+        ],
         "date": "6/21/2021",
         "pride": "3",
         "tags": [
@@ -527,10 +544,10 @@
         "media": [
             {
                 "file": "lcplogo.png",
-                "caption": ""
+                "caption": "The logo features the iconic shape of the Lyons Classic Pinball building, two flippers and a pop bumper."
             }
         ],
-        "description": [],
+        "description": ["I designed the logo for [Lyons Classic Pinball](https://www.lyonsclassicpinball.com/)! You can get it on a shirt, as a sticker, or see it on the LCP Twitch stream."],
         "date": "8/25/2023",
         "pride": "8",
         "tags": [
@@ -542,10 +559,13 @@
         "media": [
             {
                 "file": "lizard.png",
-                "caption": ""
+                "caption": "Lizard in a weird hole!"
             }
         ],
-        "description": [],
+        "description": [
+            "Playing around with chopping up textures and combining them with public domain imagery.",
+            "DISCLAIMER: The textures in this image were created with a now defunct version of ArtBreeder, which is a precursor to modern generative AI. I no longer use generative AI in my work, and this early tool was not capable of generating cohesive scenes, but I still believe it is important to denote that a form of generative AI was used."
+        ],
         "date": "7/15/2021",
         "pride": "4",
         "tags": [
@@ -557,10 +577,18 @@
         "media": [
             {
                 "file": "lizardsticker.png",
-                "caption": ""
+                "caption": "So tiny!"
+            },
+            {
+                "file": "lizardsticker2.png",
+                "caption": "The sticker has a holographic effect on the green portions."
+            },
+            {
+                "file": "lizardsticker1.png",
+                "caption": "This lizard I saw in Haiti was the muse for this project."
             }
         ],
-        "description": [],
+        "description": ["A lizard with some school supplies! I had a picture of a lizard sitting on my hard drive, and his pose inspired me to do a doodle."],
         "date": "8/18/2025",
         "pride": "6",
         "tags": [
@@ -586,14 +614,23 @@
         ]
     },
     {
-        "title": "Mixtape Colab",
+        "title": "Mixtape Phone Booth",
         "media": [
             {
                 "file": "mixtape.png",
-                "caption": ""
+                "caption": "That's me, ominously grabbing the phone."
+            },
+            {
+                "embed": "https://www.youtube.com/embed/1nA3TkXAHyQ",
+                "caption": "Meow Wolf's video about the collaboration."
             }
         ],
-        "description": [],
+        "description": [
+            "I retrofitted a phone booth to act as a portal between [Meow Wolf](https://meowwolf.com/)'s [House of Eternal Return](https://meowwolf.com/visit/santa-fe) and [Factory Obscura's Mix-Tape exhibit](https://www.factoryobscura.com/mixtape).",
+            "The phone handset was set up as a microphone/speaker for an eternally connected video call with the Mix-Tape space. The phone featured a small screen showing the Mix-Tape side of the portal, while a camera above and behind you was broadcasted to Mix-Tape.",
+            "The phone also featured a small alphanumeric display that read out questions about both exhibits. You could type in answers on the phone's keypad, and would be rewarded with a light show if yyou answered all the questions correctly.",
+            "Unfortunately, the Meow Wolf side of the portal has been replaced with a big TV screen instead. Oh well!"
+        ],
         "date": "10/10/2019",
         "pride": "8",
         "tags": [
@@ -608,10 +645,25 @@
         "media": [
             {
                 "file": "origami.png",
-                "caption": ""
+                "caption": "Some my favorites at the time. I was proud of making interesting pattern variations of the Sonobe unit."
+            },
+            {
+                "file": "origami2.png",
+                "caption": "The full 2007 collection."
+            },
+            {
+                "file": "origami3.png",
+                "caption": "The first two pieces of modular origami I ever made have managed to survive for 20 years! I have no idea how they've made it through multiple moves. Photographed on a bed spread for old time's sake."
+            },
+            {
+                "file": "origami4.png",
+                "caption": "The last Sonobe ball I made and kept. I made it out of a Trade Joe's bag on the floor of my freshman dorm room."
             }
         ],
-        "description": [],
+        "description": [
+            "I used to be really into modular origami, which is where you fold a single 'unit' many times, and then put them together like puzzle pieces.",
+            "[Learn how to make a Sonobe unit!](http://www.origami-instructions.com/modular-sonobe-unit.html)"
+        ],
         "date": "2007-2013",
         "pride": "5",
         "tags": [

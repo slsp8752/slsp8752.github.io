@@ -20,9 +20,6 @@
     pointer-events: none;
 }
 
-/* checkboxes */
-/* https://codepen.io/GeoffreyCrofte/pen/ALxorW */
-
 :root {
   --outline-color: #ff6973;
   --box-color: #ffeecc;

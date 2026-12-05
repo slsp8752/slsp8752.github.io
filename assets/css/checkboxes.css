@@ -1,3 +1,6 @@
+/* checkboxes */
+/* https://codepen.io/GeoffreyCrofte/pen/ALxorW */
+
 /* Base for label styling */
 	[type="checkbox"]:not(:checked),
 	[type="checkbox"]:checked {
