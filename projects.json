@@ -253,9 +253,29 @@
             {
                 "file": "coloring.png",
                 "caption": ""
+            },
+            {
+                "file": "coloring1.png",
+                "caption": ""
+            },
+            {
+                "file": "coloring2.png",
+                "caption": ""
+            },
+            {
+                "file": "coloring3.png",
+                "caption": ""
+            },
+            {
+                "file": "coloring4.png",
+                "caption": ""
             }
         ],
-        "description": [],
+        "description": [
+            "A coloring book I made during 2020 and into 2021 using the photobashing style I picked up making my [bird engineering designs](/projects/?project=bird-engineering). Many of the elements were sourced from [Openclipart](https://openclipart.org/), as well as from some old books I've collected.",
+            "DISCLAIMER: Some textures in this book were created with a now defunct version of ArtBreeder and a VQGAN Google Colab notebook, which are both precursors to modern generative AI. I no longer use generative AI in my work, and these early tools were not capable of generating cohesive scenes, but I still believe it is important to denote that a form of generative AI was used.",
+            "[Free PDF Download](https://www.dropbox.com/s/afr6s21tphxxzyc/Scenes_From_Elsewhere_Digital.pdf?dl=0)"
+        ],
         "date": "2/20/2021",
         "pride": "6",
         "tags": [
@@ -267,10 +287,19 @@
         "media": [
             {
                 "file": "colormachine.png",
-                "caption": ""
+                "caption": "Color machine 1. Check out the next slide to see it in action."
+            },
+            {
+                "embed": "https://www.youtube.com/embed/aO7O0lN6Swc",
+                "caption": "Demoing some of the features of Color Machine 1."
             }
         ],
-        "description": [],
+        "description": [
+            "Color Machine 1 is built from an old alarm clock radio. Now instead of telling the time, it makes pretty lights.",
+            "The switch changes between 'off' and three patterns for the LEDs. The small buttons set the LED colors to predefined palettes, and the big button randomizes the colors. The knob shifts the hue of the colors.",
+            "There isn't yet a Color Machine 2, but I would love to have a whole wall of old electronics doing weird light shows someday.",
+            "DISCLAIMER: The texture in front of the lights was created with a VQGAN Google Colab notebook, which was a precursor to modern generative AI. I no longer use generative AI in my work, but I still believe it is important to denote that a form of generative AI was used."
+        ],
         "date": "5/02/2024",
         "pride": "7",
         "tags": [
@@ -299,10 +328,13 @@
         "media": [
             {
                 "file": "digitalcoloring.png",
-                "caption": ""
+                "caption": "A bug! Color it, quick!"
             }
         ],
-        "description": [],
+        "description": [
+            "An online coloring tool I made to show off the first few coloring pages that would eventually turn into [a full coloring book](/projects/?project=scenes-from-elsewhere).",
+            "You can try it out [here](/digital-coloring-book/)."
+        ],
         "date": "5/30/2020",
         "pride": "6",
         "tags": [
@@ -390,7 +422,10 @@
                 "caption": ""
             }
         ],
-        "description": [],
+        "description": [
+            "A tool for generating FastLED gradients from a picture. Colors are selected from a vertical or horizontal line in the image and outputted as a gradient palette object. The default picture comes from my trip to Haiti.",
+            "[Use the tool yourself](/fastled-gradient-tool/)."
+        ],
         "date": "5/03/2020",
         "pride": "7",
         "tags": [
@@ -418,10 +453,18 @@
         "media": [
             {
                 "file": "friendgen.png",
-                "caption": ""
+                "caption": "A friend!"
+            },
+            {
+                "file": "friendgen1.png",
+                "caption": "Even more friends! They come in all sort of shapes and colors."
             }
         ],
-        "description": [],
+        "description": [
+            "A cute lil web tool for making cute lil guys.",
+            "I would often draw random shapes in my notes in college and put eyes on them, which gave me the idea of doing the same thing with randomly generated polygons. They're unreasonably cute for how simple the concept is.",
+            "[Play with it yourself!](/friend-generator/)"
+        ],
         "date": "6/22/2020",
         "pride": "8",
         "tags": [
@@ -529,10 +572,13 @@
         "media": [
             {
                 "file": "metal.png",
-                "caption": ""
+                "caption": "The most common words in metal band names. Bigger circle = more common."
             }
         ],
-        "description": [],
+        "description": [
+            "A visualization of what words are most common in metal band names. Names were scraped from [The Metal Archives](https://www.metal-archives.com/) in 2020.",
+            "[Check out the interactive visualization](/metal-vernacular/)."
+        ],
         "date": "11/06/2020",
         "pride": "6",
         "tags": [
