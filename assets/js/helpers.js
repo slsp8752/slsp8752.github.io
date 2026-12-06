@@ -9,6 +9,15 @@ function capitalize(str){
         .join(' ');
 }
 
+function copyEmail() {
+    navigator.clipboard.writeText("srs965@gmail.com");
+    const copyText = document.getElementById("email-copy-text");
+    copyText.innerText = "COPIED!";
+    setTimeout(()=> {
+        copyText.innerText = "COPY";
+    }, 1000)
+}
+
 function slugify(title) {
     if(title === " ̶D̶R̶O̶W̶N̶") {
         return "drown";
