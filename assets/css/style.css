@@ -1,13 +1,3 @@
-/* https://gwfh.mranftl.com/fonts/source-sans-3?subsets=latin */
-/* @font-face {
-  font-display: swap;
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 400;
-  src: url('../fonts/source-sans-3-v20-latin-regular.woff2') format('woff2');
-} */
-
-/* sintony-regular - latin */
 @font-face {
   font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
   font-family: 'Sintony';
