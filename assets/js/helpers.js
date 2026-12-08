@@ -23,6 +23,8 @@ function slugify(title) {
         return "drown";
     } else if(title === "OVER&OVER&OVER") {
         return "over-over-over"
+    } else if(title === "Print-a-Cat Button") {
+        return 'print-a-cat-button'
     }
     return title.toLowerCase().replaceAll(" ", "-").replaceAll("'", "");
 }
@@ -38,7 +40,9 @@ function deslug(slug) {
         return "LCP 'Out of Time' Trophy";
     } else if(slug === "over-over-over") {
         return "OVER&OVER&OVER";
-    }
+    } else if(slug === "print-a-cat-button") {
+        return "Print-a-Cat Button";
+    } 
     const spaced = slug.replaceAll("-", " ");
     return capitalize(spaced);
 }

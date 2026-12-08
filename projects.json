@@ -675,10 +675,13 @@
         "media": [
             {
                 "file": "over.png",
-                "caption": ""
+                "caption": "Hang in there lil dino."
             }
         ],
-        "description": [],
+        "description": [
+            "A noisy digital collage.",
+            "This piece is featured in [The Gallery](/projects/?project=the-gallery)."
+        ],
         "date": "1/14/2026",
         "pride": "7",
         "tags": [
@@ -690,10 +693,21 @@
         "media": [
             {
                 "file": "photogram.png",
-                "caption": ""
+                "caption": "One angle of one of the finished 3d models."
+            },
+            {
+                "file": "photogram1.png",
+                "caption": "The scale model of Tikal."
+            },
+            {
+                "file": "photogram2.png",
+                "caption": "The software processing the photos into a 3D model."
             }
         ],
-        "description": [],
+        "description": [
+            "I worked on a team to make a system to demonstrate how photogrammetry works and presented it as a part of an event for [CU's Grand Challenge](https://www.colorado.edu/grandchallenge/). My team members made a scale model of Tikal and built a rig that you could 'fly' a camera over to take pictures. My job was to automate creating 3D models from the pictures taken, and get the models emailed to the people who took the pictures.",
+            "[Official project page](https://slaton.info/DMNS-photogrammetry/)."
+        ],
         "date": "7/30/2015",
         "pride": "5",
         "tags": [
@@ -706,10 +720,10 @@
         "media": [
             {
                 "file": "plantgauges.png",
-                "caption": ""
+                "caption": "You don't even need to water them."
             }
         ],
-        "description": [],
+        "description": ["I replaced some weather gauges with plants and lights."],
         "date": "7/10/2024",
         "pride": "6",
         "tags": [
@@ -740,10 +754,18 @@
         "media": [
             {
                 "file": "plantwalker.png",
-                "caption": ""
+                "caption": "The finished robot."
+            },
+            {
+                "file": "plantwalker1.png",
+                "caption": "The robot after being painted black and silver"
+            },
+            {
+                "file": "plantwalker2.png",
+                "caption": "The robot before it was painted."
             }
         ],
-        "description": [],
+        "description": ["I glued a bunch of recycled plastic bits and wooden rods together and made a six legged robot. This process is often referred to as 'trash bashing', which takes the concept of 'kitbashing' (combining parts from multiple model kits) and uses items that would otherwise be considered trash instead of model kit parts."],
         "date": "9/01/2023",
         "pride": "5",
         "tags": [
@@ -758,7 +780,10 @@
                 "caption": ""
             }
         ],
-        "description": [],
+        "description": [
+            "I wrote a script that intercepted the network requests from an [Amazon Dash](https://en.wikipedia.org/wiki/Amazon_Dash) button and printed out a picture of a cat using [The cat API](https://thecatapi.com).",
+            "I really liked the concept of a magic button attached to a printer that would just print a picture of a cat. However, it proved to be too popular among BTU lab members, and I felt paper was being wasted on cats that people didn't want to keep, so I quietly retired the project."
+        ],
         "date": "5/27/2016",
         "pride": "3",
         "tags": [
@@ -789,10 +814,14 @@
         "media": [
             {
                 "file": "rest.png",
-                "caption": ""
+                "caption": "The cover featuring a frog in two modes of existence."
             }
         ],
-        "description": [],
+        "description": [
+            "My very first zine! A friend organized a 'cozy winter zine jam', and I decided to write about my tendencies around boredom and rest.",
+            "View the full zine [here](https://zinesforever.com/z/rest).",
+            "More zines: [Doodle Nights](/projects/?project=doodle-nights-zine), [Rough Craft](/projects/?project=rough-craft-zine), [Hallowzine](/projects/?project=hallowzine)"
+        ],
         "date": "2/01/2025",
         "pride": "7",
         "tags": [
@@ -805,10 +834,10 @@
         "media": [
             {
                 "file": "rocket.png",
-                "caption": ""
+                "caption": "An engineering diagram for some biomechanical nonsense."
             }
         ],
-        "description": [],
+        "description": ["I photobashed together a weird alien rocket diagram."],
         "date": "6/03/2021",
         "pride": "5",
         "tags": [
@@ -845,10 +874,10 @@
         "media": [
             {
                 "file": "rrp.png",
-                "caption": ""
+                "caption": "Pinball roadrunner, complete with eye flipper!"
             }
         ],
-        "description": [],
+        "description": ["I designed the logo for a friend that operates and repairs pinball machines in New Mexico."],
         "date": "10/12/2020",
         "pride": "6",
         "tags": [
@@ -860,10 +889,10 @@
         "media": [
             {
                 "file": "shoes.png",
-                "caption": ""
+                "caption": "Pixel shoes! I wore them until they disintegrated."
             }
         ],
-        "description": [],
+        "description": ["I found these shoes and the grid of squares really made me want to put pixel art on them. So I did!"],
         "date": "10/10/2016",
         "pride": "4",
         "tags": [
@@ -918,10 +947,14 @@
         "media": [
             {
                 "file": "sparkfun.png",
-                "caption": ""
+                "caption": "The project concept, illustrated with the help of a paper sign. See it in action on the next slide."
+            },
+            {
+                "embed": "https://www.youtube.com/embed/_E-BaDbq4Dw",
+                "caption": "Magical internet button, wow!"
             }
         ],
-        "description": [],
+        "description": ["I made an IoT sign that lit up at the [Sparkfun](https://www.sparkfun.com/) main office when you pressed a button at the BTU Lab maker space."],
         "date": "3/21/2017",
         "pride": "5",
         "tags": [
@@ -1031,10 +1064,13 @@
         "media": [
             {
                 "file": "upstream.png",
-                "caption": ""
+                "caption": "Swimming upstream, despite the effort needed."
             }
         ],
-        "description": [],
+        "description": [
+            "A digital collage I made featuring a weird mutant fish.",
+            "This piece is featured in [The Gallery](/projects/?project=the-gallery)."
+        ],
         "date": "12/05/2025",
         "pride": "7",
         "tags": [
@@ -1046,10 +1082,10 @@
         "media": [
             {
                 "file": "weirdplants.png",
-                "caption": ""
+                "caption": "There's probably real plants that are much weirder than these."
             }
         ],
-        "description": [],
+        "description": ["I took various fake plant partd and reconfiguredx them into new, strange plants."],
         "date": "8/24/2023",
         "pride": "6",
         "tags": [
@@ -1076,10 +1112,13 @@
         "media": [
             {
                 "file": "6cents.png",
-                "caption": ""
+                "caption": "I love a dumb pun."
             }
         ],
-        "description": [],
+        "description": [
+            "A digital collage I made featuring an alien-looking bird.",
+            "This piece is featured in [The Gallery](/projects/?project=the-gallery)."
+        ],
         "date": "3/30/2025",
         "pride": "6",
         "tags": [
@@ -1091,10 +1130,10 @@
         "media": [
             {
                 "file": "drown.png",
-                "caption": ""
+                "caption": "The title should be read as 'don't drown', not as a todo list item you recently crossed off."
             }
         ],
-        "description": [],
+        "description": ["A digital collage I made featuring various sea life."],
         "date": "3/24/2025",
         "pride": "5",
         "tags": [
@@ -1106,10 +1145,10 @@
         "media": [
             {
                 "file": "flock.png",
-                "caption": ""
+                "caption": "This has nothing to do with the survelience cameras that unfortunately have the same name."
             }
         ],
-        "description": [],
+        "description": ["A digital collage I amde featuring a bird with too many eyes."],
         "date": "3/28/2025",
         "pride": "5",
         "tags": [
