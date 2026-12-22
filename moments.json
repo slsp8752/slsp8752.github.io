@@ -1,0 +1,116 @@
+{
+    "moments": [
+        {
+            "title": "Playground",
+            "description": [
+                "I was playing in a plastic play house and was fascinated by the bolts holding it together. I imagined if I could find the right tool, I could rearrange the house however I wanted!"
+            ],
+            "image": "icon_house.png"
+        },
+        {
+            "title": "Daycare",
+            "description": [
+                "I got banned from using the computers at after-school daycare because I kept changing the Windows theme colors to bright annoying rainbow colors."
+            ],
+            "image": "icon_daycare.png"
+        },
+        {
+            "title": "Desktop Themes by CD",
+            "description": [
+                "I wanted to customize the theme for my computer at home, but we didn't have internet. So, I would take blank CDs to the Boys and Girls club and save theme packages that people online had made to take home and install."
+            ],
+            "image": "icon_cd.png"
+        },
+        {
+            "title": "Alec Regan",
+            "description": [
+                "At the Boys and Girls Club, my mind was blown watching this kid Alec make a website on Geocities.",
+                "Alec gave me his login credentials for Geocities (featuring a very secure 6 character password). I have no clue why he didn't just show me how to make my own account.",
+                "I made my first website called 'SlatonsCrazyWorld' that featured a giant wall of gifs. Unfortunately, it did not get archived (see: iPodWizard)."
+            ],
+            "image": "icon_geo.png"
+        },
+        {
+            "title": "publicitystunt",
+            "description": [
+                "I was browsing an old website that hosted fun javascript scripts that would make snow effects or add sparkles to things, and I found there was a forum for the site.",
+                "I posted on the forum, only to find it completely abandoned. Except, somehow, there was one other person: publicitystunt. We chatted back and forth in the dead forum, Making threads that only the two of would ever reply in.",
+                "I made minimal edits to one of the snowfall scripts I found on the site (all I did was find the images and replace them with my own), and they offered to host them on a page of their website. It meant the world to me."
+            ],
+            "image": "icon_script.png"
+        },
+        {
+            "title": "iPodWizard",
+            "description": [
+                "I got a first generation iPod Nano for my birthday. I eventually found my way to the iPodWizard forums, where I learned how to modify the look of my iPod using the program iPodWizard.",
+                "This was the beginning of my habit of googling '[New thing I just got] mods' and '[New thing I just got] hacks' as soon as I could after getting something new to play around with.",
+                "Eventually I ended up deleting my SlatonsCrazyWorld website to instead host some theme tools. I somehow still didn't know how to make a new html file."
+            ],
+            "image": "icon_ipod.png"
+        },
+        {
+            "title": "GIMP",
+            "description": [
+                "One sentence here. very short sentence in fact."
+            ],
+            "image": "icon_gimp.png"
+        },
+        {
+            "title": "DeviantArt",
+            "description": [
+                "One sentence here. very short sentence in fact."
+            ],
+            "image": "icon_deviantart.png"
+        },
+        {
+            "title": "Wynveen and Renegar",
+            "description": [
+                "One sentence here. very short sentence in fact."
+            ],
+            "image": "icon_lasp.png"
+        },
+        {
+            "title": "BTU Lab",
+            "description": [
+                ""
+            ],
+            "image": "icon_btu.png"
+        },
+        {
+            "title": "Meow Wolf",
+            "description": [
+                ""
+            ],
+            "image": "icon_meowwolf.png"
+        },
+        {
+            "title": "Pinball",
+            "description": [
+                ""
+            ],
+            "image": "icon_pinball.png"
+        },
+        {
+            "title": "LASP",
+            "description": [
+                ""
+            ],
+            "image": "icon_lasp.png"
+        },
+        {
+            "title": "Zines",
+            "description": [
+                ""
+            ],
+            "image": "icon_zines.png"
+        },
+        {
+            "title": "Creatives Club",
+            "description": [
+                ""
+            ],
+            "image": "icon_cc.png"
+        }
+        
+    ]
+}

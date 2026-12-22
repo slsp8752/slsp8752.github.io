@@ -47,6 +47,14 @@ function deslug(slug) {
     return capitalize(spaced);
 }
 
+function createElementWithClasses(elementType, classes) {
+    const elem = document.createElement(elementType);
+    classes.forEach(c => {
+        elem.classList.add(c);
+    });
+    return elem;
+}
+
 function toggleNav() {
     const nav = document.getElementById("mobile-nav");
     const overlay = document.getElementById("dark-overlay");

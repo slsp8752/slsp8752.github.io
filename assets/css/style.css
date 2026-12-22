@@ -41,6 +41,16 @@ a {
     color: var(--background-highlight-color);
 }
 
+.moments-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.moment {
+    width: 25%;
+}
+
 .email-info {
     white-space: pre-line;
     font-size: .75em;
@@ -787,7 +797,7 @@ h2 {
         animation-fill-mode: none;
     }
 
-    .main-content, .main-content-projects {
+    .main-content, .main-content-projects, .main-content-moments {
         margin-top: 2.5rem;
     }
 }
@@ -815,6 +825,10 @@ h2 {
         order:-1; 
     }
     .holy-grail-flexbox > .main-content-projects {
+        width:100%;
+        min-height: 100dvh;
+    }
+    .holy-grail-flexbox > .main-content-moments {
         width:100%;
         min-height: 100dvh;
     }

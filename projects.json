@@ -108,6 +108,10 @@
             {
                 "file": "ambreeze.png",
                 "caption": ""
+            },
+            {
+                "embed": "https://www.youtube.com/embed/fk4vvdgBEkU",
+                "caption": ""
             }
         ],
         "description": [],
@@ -545,9 +549,16 @@
             {
                 "file": "lcplogo.png",
                 "caption": "The logo features the iconic shape of the Lyons Classic Pinball building, two flippers and a pop bumper."
+            },
+            {
+                "file": "lcplogo1.png",
+                "caption": "Get it on a sweatshirt!"
             }
         ],
-        "description": ["I designed the logo for [Lyons Classic Pinball](https://www.lyonsclassicpinball.com/)! You can get it on a shirt, as a sticker, or see it on the LCP Twitch stream."],
+        "description": [
+            "I designed the logo for [Lyons Classic Pinball](https://www.lyonsclassicpinball.com/)! You can get it on a shirt, as a sticker, or see it on the LCP Twitch stream.",
+            "You can [buy LCP merch with the logo on it online!](https://lyonsclassicpinball.square.site/)"
+        ],
         "date": "8/25/2023",
         "pride": "8",
         "tags": [
