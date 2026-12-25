@@ -66,6 +66,7 @@ a {
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
 }
 
 #recent-projects, #highlighted-projects {
@@ -649,7 +650,7 @@ body {
     position: fixed;
     top: -60px;
     left: 0px;
-    z-index: -1;
+    z-index: -2;
     opacity: 0.5;
     -webkit-mask-image: linear-gradient(transparent 0%, black 50%, transparent 100%);
     mask-image: linear-gradient(transparent 0%, black 50%, transparent 100%);
@@ -797,7 +798,7 @@ h2 {
         animation-fill-mode: none;
     }
 
-    .main-content, .main-content-projects, .main-content-moments {
+    .main-content, .main-content-projects, .main-content-moments, .main-content-favorites {
         margin-top: 2.5rem;
     }
 }
@@ -824,14 +825,11 @@ h2 {
         /* left sidebar second (first in second row) */
         order:-1; 
     }
-    .holy-grail-flexbox > .main-content-projects {
+    .holy-grail-flexbox > .main-content-projects, .main-content-favorites, .main-content-moments {
         width:100%;
         min-height: 100dvh;
     }
-    .holy-grail-flexbox > .main-content-moments {
-        width:100%;
-        min-height: 100dvh;
-    }
+
     .holy-grail-flexbox > .main-content {
         width:50%;
     }
