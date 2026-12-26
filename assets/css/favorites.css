@@ -2,6 +2,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-direction: column;
 }
 
 .room {
@@ -31,7 +32,17 @@
     width: 100%;
 }
 
-.room-item:hover .item-img:not(#tv-img, .frame-img) {
+.small-item-img {
+    display: block;
+    height: 100%;
+}
+
+.room-item:hover .item-img:not(#tv-img, .frame-img, #tv-img-small) {
+    filter: drop-shadow(0 0 20px var(--outline-color));
+    transform: translateY(-1px);
+}
+
+.room-item:hover .small-item-img:not(#tv-img-small, .frame-img-small) {
     filter: drop-shadow(0 0 20px var(--outline-color));
     transform: translateY(-1px);
 }
@@ -39,6 +50,31 @@
 .room-item:hover:not(.tv-blank) .tooltip {
     visibility: visible;
 }
+
+.tv-item:hover #tv-img {
+    filter: drop-shadow(50px 0 200px var(--outline-color));
+}
+
+.tv-item-small:hover #tv-img-small {
+    filter: drop-shadow(50px 0 2000px var(--outline-color));
+}
+
+.frame-item:hover .frame-img {
+    filter: drop-shadow(0 0 200px var(--outline-color));
+}
+.frame-item-small:hover .frame-img {
+    filter: drop-shadow(0 0 200px var(--outline-color));
+}
+.dial:hover .item-img {
+    filter: drop-shadow(0 0 20px #23eba8a8) !important;
+}
+.dial-small:hover .item-img {
+    filter: drop-shadow(0 0 20px #23eba8a8) !important;
+}
+.arrow:hover .item-img {
+    filter: drop-shadow(0 0 20px #1beaa5d2) !important;
+}
+
 
 .tooltip {
     visibility: hidden;
@@ -55,18 +91,10 @@
     transform: translateX(-50%);
     pointer-events: none;
     text-wrap: nowrap;
-  font-size: 1rem;
+    font-size: 1rem;
 }
 
-.tv-item:hover #tv-img {
-    filter: drop-shadow(50px 0 200px var(--outline-color));
-}
-
-.frame-item:hover .frame-img {
-    filter: drop-shadow(0 0 200px var(--outline-color));
-}
-
-.frame-img {
+.frame-img, .frame-img-small {
     z-index: -1;
 }
 
@@ -76,9 +104,10 @@
     width: 23.2%;
 }
 
-#tv-img {
+#tv-img, #tv-img-small {
     z-index: -1;
 }
+
 
 .tv-item {
     top: 39.9%;
@@ -93,8 +122,11 @@
     width: 2.5%;
 }
 
-.dial:hover .item-img {
-    filter: drop-shadow(0 0 20px #23eba8a8) !important;
+.dial-small {
+    filter: drop-shadow(0 0 10px #10d0468b);
+    top: 33.1%;
+    left: 66.2%;
+    width: 5.2%;
 }
 
 .tv-blank {
@@ -107,10 +139,6 @@
     top: 10%;
     left: 20%;
     width: 10%;
-}
-
-.arrow:hover .item-img {
-    filter: drop-shadow(0 0 20px #1beaa5d2) !important;
 }
 
 .noise {
@@ -127,12 +155,26 @@
     left: 26%;
 }
 
+.noise-small {
+    pointer-events: none;
+    position: absolute;
+    width: 30%;
+    height: 21%;
+    background-image: url("../images/misc/static.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: -1;
+    opacity: .15;
+    top: 21%;
+    left: 31%;
+}
+
 .overlay {
   pointer-events: none;
   position: absolute;
     width: 14%;
     height: 18%;
-        top: 40%;
+    top: 40%;
     left: 26%;
   background:
       repeating-linear-gradient(
@@ -144,6 +186,93 @@
   z-index: 5;
 }
 
-@media screen and (max-width: 1300px) {
+.overlay-small {
+  pointer-events: none;
+  position: absolute;
+    width: 30%;
+    height: 21%;
+    top: 21%;
+    left: 31%;
+  background:
+      repeating-linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0) 0,
+      rgba(0, 0, 0, 0.3) 50%,
+      rgba(0, 0, 0, 0) 100%);
+  background-size: auto 4px;
+  z-index: 5;
+}
 
+#instructions {
+    margin-top: 5rem;
+}
+
+.small-room {
+    display: none;
+    margin-top: 1rem;
+    position: relative;
+    max-width: 2000px;
+    user-select: none;
+}
+
+@media screen and (max-width: 1300px) {
+    .room {
+        display: none;
+    }
+    .small-room {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 737px) {
+    .small-room {
+        margin-top: 1rem;
+    }
+    #instructions {
+        margin-top: 1rem;
+    }
+}
+
+.small-room-item {
+    display: flex;
+    justify-content: center;
+}
+
+.small-room-img {
+    width: 100%;
+    height: 70%;
+    display: block;
+}
+
+.small-container {
+    display: flex;
+    justify-content: center;
+}
+
+.footer {
+    position: static;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3rem;
+    background-color: black;
+}
+
+.demargin {
+    margin-top: -15rem;
+}
+
+.frame-item-small {
+    top: 9.4%;
+    left: 20.2%;
+    width: 59.4%;
+}
+
+.tv-item-small {
+    width: 34%;
+    left: 28%;
+    top: 20%;
 }

@@ -1,3 +1,11 @@
+/*
+TODO
+remove hrefs and use click handler to check touch/click
+when touched, display title with link at bottom of screen instead of navigating
+add tv, arrange plushes
+add picture frame
+*/
+
 tvImages = [
     "miscast.png",
     "alfred-valley.png",
@@ -75,12 +83,41 @@ tvIndex = Math.floor(Math.random() * tvLinks.length);
 
 tv = document.getElementById("tv");
 tvImg = document.getElementById("tv-img");
-tvLink = document.getElementById("tv-link");
 tvLabel = document.getElementById("tv-label");
 
+tvSmall = document.getElementById("tv-small");
+tvImgSmall = document.getElementById("tv-img-small");
+tvLabelSmall = document.getElementById("tv-label-small");
+
 tvImg.src = `../assets/images/faves/${tvImages[tvIndex]}`;
-tvLink.href = tvLinks[tvIndex];
+tv.dataset.url = tvLinks[tvIndex];
 tvLabel.innerText = tvLabels[tvIndex];
+tvImgSmall.src = `../assets/images/faves/${tvImages[tvIndex]}`;
+tvSmall.dataset.url = tvLinks[tvIndex];
+tvLabelSmall.innerText = tvLabels[tvIndex];
+
+items = document.getElementsByClassName("room-item");
+Array.from(items).forEach(item => {
+    if(item.classList.contains("dial") || item.classList.contains("arrow") || item.classList.contains("dial-small")) {
+        return;
+    }
+    item.addEventListener('pointerup', (event) => {
+        if(event.button == 2) {
+            return;
+        }
+        if (event.pointerType === "mouse") {
+            window.open(item.dataset.url, '_blank');
+        }
+        if (event.pointerType === "touch") {
+            if(item.matches(':hover')) {
+                window.open(item.dataset.url, '_blank');
+            }
+        }
+    });
+});
+
+
+
 
 pictureImages = [
     "corrodedparadoxz.png",
@@ -105,8 +142,10 @@ pictureIndex = Math.floor(Math.random() * pictureLinks.length);
 
 picture = document.getElementById("picture");
 pictureImg = document.getElementById("picture-img");
-pictureLink = document.getElementById("picture-link");
 pictureLabel = document.getElementById("picture-label");
+pictureSmall = document.getElementById("picture-small");
+pictureImgSmall = document.getElementById("picture-img-small");
+pictureLabelSmall = document.getElementById("picture-label-small");
 
 setPicture();
 
@@ -116,22 +155,33 @@ function changeChannel() {
         tvIndex = 0;
     }
     tvImg.src = tvImg.src = "../assets/images/faves/blank.png";
-    tvLink.href = "";
+    tv.dataset.url = "";
     tvLabel.innerText = "";
     tv.classList.add("tv-blank");
+    tvImgSmall.src = tvImg.src = "../assets/images/faves/blank.png";
+    tvSmall.dataset.url = "";
+    tvLabelSmall.innerText = "";
+    tvSmall.classList.add("tv-blank");
     setTimeout(()=> {
         tvImg.src = `../assets/images/faves/${tvImages[tvIndex]}`;
-        tvLink.href = tvLinks[tvIndex];
+        tv.dataset.url = tvLinks[tvIndex];
         tvLabel.innerText = tvLabels[tvIndex];
         tv.classList.remove("tv-blank");
+        tvImgSmall.src = `../assets/images/faves/${tvImages[tvIndex]}`;
+        tvSmall.dataset.url = tvLinks[tvIndex];
+        tvLabelSmall.innerText = tvLabels[tvIndex];
+        tvSmall.classList.remove("tv-blank");
     }, 450);
     
 }
 
 function setPicture() {
     pictureImg.src = `../assets/images/faves/${pictureImages[pictureIndex]}`;
-    pictureLink.href = pictureLinks[pictureIndex];
+    picture.dataset.url = pictureLinks[pictureIndex];
     pictureLabel.innerText = pictureLabels[pictureIndex];
+    pictureImgSmall.src = `../assets/images/faves/${pictureImages[pictureIndex]}`;
+    pictureSmall.dataset.url = pictureLinks[pictureIndex];
+    pictureLabelSmall.innerText = pictureLabels[pictureIndex];
 }
 function nextPicture() {
     pictureIndex++;
